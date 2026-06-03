@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: daka
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: DATA_DIR
+        value: /opt/render/project/data
+      - key: NODE_ENV
+        value: production
+    disk:
+      name: data
+      mountPath: /opt/render/project/data
+      sizeGB: 1

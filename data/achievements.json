@@ -1,0 +1,17 @@
+[
+  {"id": "first_checkin", "name": "初次打卡", "icon": "🌱", "desc": "完成第一次打卡", "condition": {"type": "totalCheckins", "value": 1}},
+  {"id": "streak_7", "name": "一周连胜", "icon": "🔥", "desc": "连续打卡7天", "condition": {"type": "streak", "value": 7}},
+  {"id": "streak_30", "name": "月度全勤", "icon": "💪", "desc": "连续打卡30天", "condition": {"type": "streak", "value": 30}},
+  {"id": "streak_100", "name": "百日传奇", "icon": "💯", "desc": "连续打卡100天", "condition": {"type": "streak", "value": 100}},
+  {"id": "speed_3", "name": "闪电速度", "icon": "⚡", "desc": "连续3天在提醒后10分钟内打卡", "condition": {"type": "speedStreak", "value": 3}},
+  {"id": "words_100", "name": "百词斩", "icon": "📚", "desc": "累计背完100个单词", "condition": {"type": "totalWords", "value": 100}},
+  {"id": "words_500", "name": "词汇大师", "icon": "🎓", "desc": "累计背完500个单词", "condition": {"type": "totalWords", "value": 500}},
+  {"id": "nightowl_10", "name": "夜猫子", "icon": "🌙", "desc": "累计10次在23:00后打卡", "condition": {"type": "nightCheckins", "value": 10}},
+  {"id": "earlybird_10", "name": "早起鸟", "icon": "🌅", "desc": "累计10次在6:00-8:00打卡", "condition": {"type": "morningCheckins", "value": 10}},
+  {"id": "custom_20", "name": "自主学习者", "icon": "🔧", "desc": "添加20个自定义单词", "condition": {"type": "customWords", "value": 20}},
+  {"id": "conquer_library", "name": "词库征服者", "icon": "🏰", "desc": "完整背完一个词库的所有单词", "condition": {"type": "libraryConquered", "value": 1}},
+  {"id": "level_30", "name": "王者风范", "icon": "👑", "desc": "升至Lv.30", "condition": {"type": "level", "value": 30}},
+  {"id": "freeze_used", "name": "不屈不挠", "icon": "🛡️", "desc": "使用冻结卡保护streak", "condition": {"type": "freezeUsed", "value": 1}},
+  {"id": "task_50", "name": "任务达人", "icon": "🎯", "desc": "完成50个每日任务", "condition": {"type": "tasksCompleted", "value": 50}},
+  {"id": "weekly_champion", "name": "周冠军", "icon": "🥇", "desc": "某周排行榜第1名", "condition": {"type": "weeklyRank1", "value": 1}}
+]

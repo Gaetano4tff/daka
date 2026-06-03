@@ -1,0 +1,25 @@
+{
+  "name": "daka",
+  "version": "1.0.0",
+  "description": "多邻国风格每日打卡背单词 - 游戏化学习激励工具",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "vocabulary",
+    "checkin",
+    "gamification",
+    "learning"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "node-notifier": "^10.0.1",
+    "node-schedule": "^2.1.1",
+    "sql.js": "^1.14.1",
+    "uuid": "^9.0.0"
+  }
+}
